@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Галерея - Beauty Corner</title>
+    <style>
+        /* Скопійовані базові стилі для ідентичного вигляду */
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #fcf8f8; color: #333; }
+        header { background-color: #e5828a; color: white; text-align: center; padding: 30px 20px; }
+        header h1 { margin: 0; font-size: 32px; }
+        header p { margin: 10px 0 0 0; font-style: italic; }
+        nav { background-color: #d66f77; text-align: center; padding: 10px 0; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 18px; }
+        nav a:hover { text-decoration: underline; }
+        
+        /* Стилі спеціально для галереї зображень */
+        .gallery-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .gallery-item {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 8px;
+            width: 250px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .gallery-item p {
+            margin: 10px 0 0 0;
+            font-weight: bold;
+            color: #555;
+        }
+        
+        /* Стиль для кнопки повернення */
+        .btn-back {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: #e5828a;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .btn-back:hover { background-color: #d66f77; }
+        
+        footer { background-color: #e5828a; color: white; text-align: center; padding: 20px; margin-top: 40px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Галерея засобів</h1>
+        <p>Фотографії моїх улюблених косметичних продуктів</p>
+    </header>
+
+    <nav>
+        <nav>
+        <a href="index.html">Головна</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="about.html">Про нас</a>
+        <a href="register.html">Реєстрація</a>
+    </nav>
+    </nav>
+
+    <div class="gallery-container">
+        <h2>Моя поличка краси</h2>
+        <div class="grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1608248597481-496100c8c836?w=400" alt="Крем для обличчя">
+                <p>Зволожуючий крем</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400" alt="Помада">
+                <p>Нюдова помада</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400" alt="Парфуми">
+                <p>Весняний аромат</p>
+            </div>
+        </div>
+
+        <a href="index.html" class="btn-back">Повернутися на головну</a>
+    </div>
+
+    <footer>
+        <p>Ліцей "Львівський"</p>
+        <p>Створено: Виходцева Вероніка • 10-Б клас • 2026</p>
+    </footer>
+
+</body>
+</html>

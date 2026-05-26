@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Про нас - Beauty Corner</title>
+    <style>
+        /* Базовий каркас сайту */
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #fcf8f8; color: #333; }
+        header { background-color: #e5828a; color: white; text-align: center; padding: 30px 20px; }
+        header h1 { margin: 0; font-size: 32px; }
+        header p { margin: 10px 0 0 0; font-style: italic; }
+        nav { background-color: #d66f77; text-align: center; padding: 10px 0; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 18px; }
+        nav a:hover { text-decoration: underline; }
+        
+        /* Стилізація текстового блоку "Про нас" */
+        .about-content {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .about-content h2 { color: #e5828a; border-bottom: 2px solid #fcf8f8; padding-bottom: 10px; }
+        .about-content p { line-height: 1.6; font-size: 16px; }
+
+        /* --- Стилізація Форми зворотного зв'язку --- */
+        .feedback-box {
+            max-width: 450px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+        .feedback-box h3 {
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 25px;
+            color: #333;
+            font-size: 22px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #666;
+            font-weight: bold;
+        }
+        .form-group input, 
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Щоб падінги не вилазили за ширину 100% */
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+        .form-group input::placeholder, 
+        .form-group textarea::placeholder {
+            color: #ccc;
+        }
+        .form-group textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        /* Кнопка "Відправити" */
+        .btn-submit {
+            width: 100%;
+            padding: 12px;
+            background-color: #4caf50; /* Зелений колір як на зразку */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .btn-submit:hover {
+            background-color: #45a049;
+        }
+
+        /* Кнопка повернення */
+        .btn-back {
+            display: inline-block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #e5828a;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .btn-back:hover { background-color: #d66f77; }
+        .center-wrapper { text-align: center; }
+
+        footer { background-color: #e5828a; color: white; text-align: center; padding: 20px; margin-top: 40px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Про нас</h1>
+        <p>Хто ми та яка наша місія</p>
+    </header>
+
+    <nav>
+        <nav>
+        <a href="index.html">Головна</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="about.html">Про нас</a>
+        <a href="register.html">Реєстрація</a>
+    </nav>
+    </nav>
+
+    <div class="about-content">
+        <h2>Ласкаво просимо до Beauty Corner!</h2>
+        <p><strong>Чим займається наш проєкт:</strong> Ми створюємо затишний простір для оглядів найкращих косметичних доглядових та декоративних засобів, ділимося корисними порадами для підтримки природної краси.</p>
+        <p><strong>Для кого створений сайт:</strong> Для дівчат та хлопців, які прагнуть правильно підібрати щоденний догляд за шкірою, розібратися у складових косметики та знайти свій ідеальний аромат.</p>
+        <p><strong>Чому варто довіряти саме нам:</strong> Усі огляди базуються на сучасному аналізі засобів, особистому досвіді використання та рекомендаціях провідних дерматологів.</p>
+        <p><strong>Про автора:</strong> Блог веде Вероніка, учениця 10-Б класу, яка захоплюється б'юті-сферою та веб-розробкою.</p>
+    </div>
+
+    <div class="feedback-box">
+        <h3>Зворотній зв'язок</h3>
+        <form>
+            <div class="form-group">
+                <label for="username">Ім'я:</label>
+                <input type="text" id="username" placeholder="Ваше ім'я" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="useremail">Електронна пошта:</label>
+                <input type="email" id="useremail" placeholder="example@mail.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Повідомлення:</label>
+                <textarea id="message" placeholder="Введіть ваше повідомлення тут..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn-submit">Відправити</button>
+        </form>
+    </div>
+
+    <div class="center-wrapper">
+        <a href="index.html" class="btn-back">Повернутися на головну</a>
+    </div>
+
+    <footer>
+        <p>Ліцей "Львівський"</p>
+        <p>Створено: Виходцева Вероніка • 10-Б клас • 2026</p>
+    </footer>
+
+</body>
+</html>

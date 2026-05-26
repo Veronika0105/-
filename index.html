@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мій косметичний блог</title>
+    <style>
+        /* 1. Налаштування всієї сторінки */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Сторінка завжди займає всю висоту екрана */
+            background-color: #fff5f8; /* Дуже ніжний рожевий фон */
+        }
+
+        /* 2. Шапка (Header) та Підвал (Footer) */
+        header, footer {
+            background-color: #ff85a2; /* Рожевий колір косметичної теми */
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        
+
+        /* 3. КОНТЕЙНЕР FLEXBOX (найважливіша частина) */
+        .container {
+            display: flex;       /* Вмикає режим Flexbox */
+            flex: 1;             /* Заповнює вільний простір між шапкою і підвалом */
+            gap: 15px;           /* Робить невеликі відступи між блоками */
+            padding: 20px;
+        }
+
+        /* 4. Налаштування трьох блоків */
+        .box {
+            flex: 1;             /* Робить всі 3 блоки однаковими за шириною */
+            background-color: white;
+            border: 2px solid #ffc1d1;
+            border-radius: 10px; /* Закруглені кути */
+            padding: 15px;
+            
+            /* Центрування вмісту всередині блоку */
+            display: flex;
+            flex-direction: column;
+            align-items: center;    /* Центрує горизонтально */
+            justify-content: center; /* Центрує вертикально */
+            text-align: center;
+        }
+
+        /* Стиль для «картинок» (сірих квадратів) */
+        .image-placeholder {
+            width: 120px;
+            height: 120px;
+            background-color: #fce4ec;
+            border-radius: 50%; /* Робить картинку круглою */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            font-size: 40px;
+        }/* Стилі для нашого меню */
+nav {
+    background-color: #ff85a2; /* Такий же рожевий, як у шапки */
+    width: 100%;
+}
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex; /* Робимо кнопки в ряд */
+    justify-content: center;
+}
+nav li {
+    width: 200px;
+}
+nav a {
+    display: block;
+    padding: 15px 0;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+nav a:hover {
+    background-color: #e6738f; /* Ефект при наведенні */
+}
+    </style>
+</head>
+<body>
+
+    <header>
+
+    <h1>Beauty Corner: Мій догляд</h1>
+    ...
+</header>
+<section class="gallery-content">
+    <h2>Мій косметичний арсенал</h2>
+    <p>Тут зібрані засоби, які я протестувала особисто:</p>
+    
+    <div class="gallery-grid">
+        <div class="item">
+            <img src="cream.jpg" alt="Зволожуючий крем" width="200">
+            <h3>Зволоження</h3>
+            <p>Мій фаворит — легкий гель-крем з гіалуроновою кислотою.</p>
+        </div>
+        
+        <div class="item">
+            <img src="lipstick.jpg" alt="Помада" width="200">
+            <h3>Акцент на губи</h3>
+            <p>Нюдова матова помада, яка тримається весь день.</p>
+        </div>
+
+        <div class="item">
+            <img src="perfume.jpg" alt="Парфуми" width="200">
+            <h3>Аромат дня</h3>
+            <p>Легкі квіткові ноти для весняного настрою.</p>
+        </div>
+    </div>
+</section>
+
+    </ul>
+</nav>
+        <nav>
+        <a href="index.html">Головна</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="about.html">Про нас</a>
+        <a href="register.html">Реєстрація</a>
+    </nav>
+</nav>
+    </header>
+    <section class="about-text">
+    <h2>Привіт, я Вероніка! 👋</h2>
+    <p>Я учениця 10-Б класу ліцею "Львівський" і я обожнюю тему догляду за собою. Цей блог — моє хобі, де я ділюся знахідками зі світу б’юті-індустрії.</p>
+    
+    <h3>Чому я це роблю?</h3>
+    <ul>
+        <li>Хочу допомогти подругам обирати якісну косметику.</li>
+        <li>Розповідаю, як зробити щоденний догляд простим і приємним.</li>
+        <li>Тестую новинки та чесно пишу про їхню ефективність.</li>
+    </ul>
+
+    <blockquote style="font-style: italic; color: #d63384;">
+        "Краса починається з любові до себе та правильного догляду."
+    </blockquote>
+</section>
+
+    <div class="container">
+        <div class="box">
+            <div class="image-placeholder">🧴</div>
+            <h3>Догляд за обличчям</h3>
+            <p>Зволожуючі креми, сироватки та тоніки для сяючої шкіри.</p>
+        </div>
+
+        <div class="box">
+            <div class="image-placeholder">💄</div>
+            <h3>Декоративна косметика</h3>
+            <p>Мої улюблені помади, палетки тіней та туші для вій.</p>
+        </div>
+
+        <div class="box">
+            <div class="image-placeholder">✨</div>
+            <h3>Аромати</h3>
+            <p>Парфуми, які створюють особливий настрій на кожен день.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Ліцей "Львівський"</p>
+        <p>Створено: (Виходцева Вероніка) • 10-Б клас • 2026</p>
+    </footer>
+
+</body>
+</html>
+<h2>Моя Галерея</h2>
+<img src="тут_назва_твоєї_картинки.jpg" width="300" alt="Косметика">
+<p><a href="index.html">Повернутися на головну</a></p>
+<h2>Про проект</h2>
+<p>Мене звати Вероніка. Цей сайт про мій догляд за собою.</p>
+<p><a href="index.html">Повернутися на головну</a></p>
+
+

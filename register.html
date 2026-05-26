@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Реєстрація - Beauty Corner</title>
+    <style>
+        /* Базові стилі сайту для гармонійного вигляду */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fcf8f8;
+            color: #333;
+        }
+        header {
+            background-color: #e5828a;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        header p {
+            margin: 10px 0 0 0;
+            font-style: italic;
+        }
+        nav {
+            background-color: #d66f77;
+            text-align: center;
+            padding: 10px 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Стилізація форми реєстрації (Завдання 3) --- */
+        .register-form-container {
+            width: 500px; /* Задаємо ширину форми 500px відповідно до завдання */
+            margin: 40px auto; /* Центруємо форму на сторінці */
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            box-sizing: border-box;
+        }
+        
+        .register-form-container h2 {
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        /* Стилізація полів форми */
+        .form-field {
+            margin-bottom: 15px;
+        }
+
+        /* Робимо підписи та поля на різних рядках за допомогою width: 100% та display: block */
+        .form-field label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .form-field input[type="text"],
+        .form-field input[type="email"],
+        .form-field input[type="password"],
+        .form-field input[type="number"],
+        .form-field select {
+            width: 100%; /* Задаємо ширину 100% для input та select за умовою завдання */
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Щоб відступи не збільшували ширину поля */
+            font-size: 14px;
+        }
+
+        /* Стилізація для прапорця (checkbox) */
+        .checkbox-field {
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        .checkbox-field input {
+            margin-right: 8px;
+        }
+
+        /* Кнопка "Зареєструватися" (Синє оформлення як на зразку) */
+        .btn-register {
+            width: auto;
+            padding: 10px 20px;
+            background-color: #007bff; /* Гарний синій колір */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            display: block;
+        }
+        .btn-register:hover {
+            background-color: #0056b3;
+        }
+
+        /* Кнопка повернення */
+        .btn-back {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #e5828a;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .btn-back:hover { background-color: #d66f77; }
+        .center-wrapper { text-align: center; }
+
+        footer {
+            background-color: #e5828a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Форма реєстрації</h1>
+        <p>Приєднуйся до нашої б'юті-спільноти</p>
+    </header>
+
+    <nav>
+        <nav>
+        <a href="index.html">Головна</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="about.html">Про нас</a>
+        <a href="register.html">Реєстрація</a>
+    </nav>
+    </nav>
+
+    <div class="register-form-container">
+        <h2>Форма реєстрації</h2>
+        
+        <form>
+            <div class="form-field">
+                <label for="firstName">Ім'я:</label>
+                <input type="text" id="firstName" required>
+            </div>
+
+            <div class="form-field">
+                <label for="lastName">Прізвище:</label>
+                <input type="text" id="lastName" required>
+            </div>
+
+            <div class="form-field">
+                <label for="email">Електронна пошта:</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div class="form-field">
+                <label for="password">Пароль:</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <div class="form-field">
+                <label for="confirmPassword">Підтвердження паролю:</label>
+                <input type="password" id="confirmPassword" required>
+            </div>
+
+            <div class="form-field">
+                <label for="age">Вік:</label>
+                <input type="number" id="age" min="1" max="100" required>
+            </div>
+
+            <div class="form-field">
+                <label for="gender">Стать:</label>
+                <select id="gender">
+                    <option value="male">Чоловіча</option>
+                    <option value="female">Жіноча</option>
+                    <option value="other">Інша</option>
+                </select>
+            </div>
+
+            <div class="checkbox-field">
+                <label for="terms">
+                    <input type="checkbox" id="terms" required>
+                    Я погоджуюсь з умовами використання
+                </label>
+            </div>
+
+            <button type="submit" class="btn-register">Зареєструватися</button>
+        </form>
+    </div>
+
+    <div class="center-wrapper">
+        <a href="index.html" class="btn-back">Повернутися на головну</a>
+    </div>
+
+    <footer>
+        <p>Ліцей "Львівський"</p>
+        <p>Створено: Виходцева Вероніка • 10-Б клас • 2026</p>
+    </footer>
+
+</body>
+</html>
